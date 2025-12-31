@@ -1,1 +1,1 @@
-# Sample
+# Quote Generator
