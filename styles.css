@@ -1,0 +1,129 @@
+*{
+    overflow: hidden;
+    margin:0;
+    padding:0;
+    font-family: 'lato', sans-serif;
+}
+.main-container{
+    background-image: url(https://images.unsplash.com/photo-1758407909328-6b46fbfc5f98?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    top:0;
+    bottom:0;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:10px;
+}
+.container{
+
+    background-color:#F7EAC9 ;
+    border: 1px solid #ccc;
+    background: linear-gradient(135deg, #F7EAC9 0%, #BBB59B 100%);
+    max-width:90%;
+    width: 700px;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+}
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:80%;
+    overflow: auto;
+    margin:20px;
+}
+button{
+    background-color: rgb(96, 204, 116);
+    border:none;
+    padding:10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px;
+}
+button:hover{
+    background-color: rgb(46, 154, 66);
+    color:#fff;
+}
+.quote{
+    font-size: 24px;
+    text-align: center;
+    margin: 20px;
+   line-height: 2rem;
+   overflow: auto;
+    
+}
+.author{
+    font-size: 20px;
+    text-align: center;
+    margin: 10px;
+    font-style: italic;
+    font-weight: bold;
+}
+.about{
+    position: absolute;
+    top:10px;
+    right:10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+.popup-container {
+  position: fixed;             
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); 
+  display: none;               
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+
+.popup {
+  background-color: #BBB59B;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popup-content {
+  font-size: 18px;
+  text-align: center;
+  line-height: 1.5rem;
+}
+
+.close-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
